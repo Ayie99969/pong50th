@@ -8,7 +8,7 @@ build = "build.rs"
 
 [dependencies]
 raylib = "3.7.0"
-rand = "0.8.5"
+rand = "0.9.3"
 lazy_static = "1.4.0"
 
 [target.'cfg(windows)'.build-dependencies]
